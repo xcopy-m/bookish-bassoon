@@ -1,10 +1,16 @@
-const Button = ({ onSubmit }: { onSubmit: React.MouseEventHandler<HTMLButtonElement> }) => {
+const Button = ({
+  editStudent,
+  onSubmit,
+}: {
+  editStudent: boolean
+  onSubmit: React.MouseEventHandler<HTMLButtonElement>
+}) => {
   return (
     <button
       onClick={onSubmit}
-      className="h-12 w-20 rounded-xl bg-green-700 p-3 text-white hover:bg-green-900"
+      className="h-full w-full rounded-xl bg-green-700 p-3 text-white hover:bg-green-900"
     >
-      Add
+      {editStudent ? 'Update' : 'Add'}
     </button>
   )
 }

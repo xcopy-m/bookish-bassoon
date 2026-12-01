@@ -1,5 +1,15 @@
+import type React from 'react'
+
 interface StudentDataType {
-  studentData: Array<{ studentName: string; studentClass: string; studentRollNo: string }>
+  studentData: Array<StudentItemType>
+  onHandleItemClick: (e: React.MouseEvent<HTMLElement>) => void
 }
 
-export { type StudentDataType }
+interface StudentItemType {
+  id: string
+  studentName: string
+  studentClass: string
+  studentRollNo: string
+}
+
+export { type StudentDataType, type StudentItemType }
