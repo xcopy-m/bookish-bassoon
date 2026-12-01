@@ -55,9 +55,9 @@ src/
 ├── data/          # Optional sample data
 ├── hooks/         # Student management and persistence logic
 ├── types/         # TypeScript type definitions
-├── App.tsx        # Main application
+├── root.app.tsx        # Main application
 ├── index.css      # Global styles and theme
-└── main.tsx       # Application entry point
+└── root.main.tsx       # Application entry point
 ```
 
 ## Student Data Model
