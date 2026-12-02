@@ -50,6 +50,11 @@ const StudentManagement = () => {
   }
 
   const editStudentItem = (id: string) => {
+    if (editStudent) {
+      clearAll()
+      setEditStudent((prev) => !prev)
+      return
+    }
     setEditStudent((prev) => !prev)
     const student = studentList.find((item) => id === item.id)
     if (!student) {

@@ -8,7 +8,6 @@ const getItem = (key: string): StudentItemType[] | null => {
   const item = localStorage.getItem(key)
 
   if (!item) {
-    alert('item not found!!')
     return null
   }
 
